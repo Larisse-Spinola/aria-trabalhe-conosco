@@ -7,6 +7,16 @@
 <meta name="description" content="Faça parte da equipe Aria Fisioterapia & Performance. Envie sua candidatura.">
 <meta property="og:title" content="Aria · Trabalhe conosco">
 <meta property="og:description" content="Faça parte de uma nova perspectiva sobre movimento, reabilitação e performance.">
+<script>
+  // Navegadores internos de apps (Instagram, Facebook, TikTok...) bloqueiam o formulário
+  // do Google dentro de moldura. Neles, o formulário abre direto, em tela cheia.
+  (function () {
+    var FORM = "https://script.google.com/macros/s/AKfycbz0gYsnfJ81Aes8oFyh_ObSYREewcaAYfZtGWWr-oIyxXkxRD5jd8ofvoxuqSR2kc89/exec";
+    var ua = navigator.userAgent || "";
+    var inApp = /Instagram|FBAN|FBAV|FB_IAB|FBIOS|FB4A|Messenger|TikTok|musical_ly|Bytedance|Snapchat|LinkedInApp|Pinterest|Line\//i.test(ua);
+    if (inApp) { window.location.replace(FORM); }
+  })();
+</script>
 <style>
   html,body{margin:0;height:100%;background:#f4f2ee}
   iframe{position:fixed;inset:0;width:100%;height:100%;border:0}
